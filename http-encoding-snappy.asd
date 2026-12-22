@@ -1,9 +1,9 @@
 (defsystem "http-encoding-snappy"
-  :version "0.1.1"
+  :version "0.1.2"
   :description "snappy Content-Encoding adapter over compression-protocol"
   :author "Nikolai Matiushev"
   :license "MIT"
-  :depends-on ("http-protocol" "compression-protocol" "cl-stack-snappy")
+  :depends-on ("http-protocol" "compression-protocol" (:version "cl-stack-snappy" "1.3.1.5"))
 
   :serial t
   :pathname "src"
