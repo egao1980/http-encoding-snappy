@@ -12,7 +12,7 @@
   :in-order-to ((test-op (test-op "http-encoding-snappy/tests"))))
 
 (defsystem "http-encoding-snappy/tests"
-  :depends-on ("http-encoding-snappy" "http-protocol/conformance" "rove")
+  :depends-on ("http-encoding-snappy" "http-protocol/conformance" (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2"))
   :pathname "tests"
   :serial t
   :components ((:file "package")
